@@ -9,7 +9,8 @@ import Edit from '../components/Edit';
 import { uploadToCloudinary, viewResumeAPI } from '../services/apiServices';
 import { downloadResumeAPI } from '../services/apiServices';
 import html2canvas from 'html2canvas'
-import jsPDF from 'jsPDF'
+// import jsPDF from 'jspdf'
+import { jsPDF } from "jspdf";
 
 
 
